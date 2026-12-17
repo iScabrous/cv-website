@@ -11,7 +11,7 @@ Interaktiver Lebenslauf und IT-Infrastruktur-Portfolio von **Nico Bührig** mit 
 
 - **Frontend:** Semantisches HTML5, Vanilla CSS3 (Custom Design System), modernes Vanilla JavaScript.
 - **Hosting & CDN:** Cloudflare Pages (Serverless, globale Edge-Distribution).
-- **Edge Worker Proxy:** Cloudflare Worker (`worker.js`) als API-Gateway für `/api/status-badge` mit Server-Side-Caching (60s) und SVG-Fallback für das Live-Monitoring aus Uptime Kuma.
+- **Edge Worker Proxy:** Cloudflare Worker (`worker.js`) als API-Gateway für `/api/status-badge` mit Server-Side-Caching (60s), konfigurierbarer Upstream-URL über das Worker-Secret `KUMA_BADGE_URL` (optional abgesichert via `KUMA_BADGE_SECRET` Header) und SVG-Fallback.
 - **GitOps:** Automatisches Deployment bei Push auf `main` über die Cloudflare Pages / Workers Integration.
 
 ---

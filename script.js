@@ -1,5 +1,5 @@
 document.addEventListener("DOMContentLoaded", function() {
-    const user = "nico";
+    const user = "kontakt.nico";
     const domain = "buehrig.org";
     const mailAddr = user + "@" + domain;
 

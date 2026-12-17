@@ -55,7 +55,7 @@
                 <img src="logo-siemens.png" alt="Siemens Logo" class="company-logo" width="45" height="45">
                 <div>
                     <p class="card-title">Siemens AG</p>
-                    <p class="card-subtitle">Werkstudent Information Technology (IT GX XS COS)</p>
+                    <p class="card-subtitle">Werkstudent Information Technology</p>
                 </div>
             </div>
             <div class="date-badge">10/2020 – 10/2022</div>
@@ -94,9 +94,7 @@
                 <div>
                     <p class="card-title">
                         Proxmox Homelab & GitOps
-                        <a href="https://kuma.nico-core.de/status/public" target="_blank" rel="noopener noreferrer">
-                            <img src="/api/status-badge" alt="Lab Status" class="status-badge" id="lab-status-badge">
-                        </a>
+                        <img src="/api/status-badge" alt="Lab Status" class="status-badge" id="lab-status-badge">
                     </p>
                     <p class="card-subtitle">Praktische Virtualisierung, CI/CD & Automatisierung</p>
                 </div>
@@ -105,9 +103,9 @@
         </div>
         <ul>
             <li><strong>Virtualisierung & Container-Isolation:</strong> Betrieb isolierter LXC-Container auf Proxmox VE mit eigener Firewall-Struktur (getrennte Regelsätze für Webdienste, Infrastruktur und CI/CD). Versionierung aller Stacks via Git.</li>
-            <li><strong>GitOps CI/CD & Automatisierung:</strong> Deployment-Pipeline via GitHub Actions und eigenem Self-Hosted Runner (CT 115). Automatisierte Syntax- und Secret-Prüfungen vor dem Rollout sowie Shell-Skripte zur Systemwartung.</li>
-            <li><strong>Netzwerksicherheit & Disaster Recovery:</strong> Sicherer Fernzugriff via Cloudflare Tunnel (keine offenen Router-Ports) und Nginx Proxy Manager. Automatisiertes Backup-Konzept mit clientseitiger Verschlüsselung via Rclone auf Cloud-Speicher.</li>
-            <li><strong>Smart Home & Sensorik:</strong> Home-Assistant-Setup mit separatem Raspberry Pi als Funk-Gateway (Zigbee & Z-Wave via MQTTS), SD-Kartenschutz und eigene Überwachungsskripte mit Push-Alarmen ans Smartphone.</li>
+            <li><strong>GitOps CI/CD & Automatisierung:</strong> Deployment-Pipeline via GitHub Actions und eigenem Self-Hosted Runner. Automatisierte Syntax- und Secret-Prüfungen vor dem Rollout sowie Shell-Skripte zur Systemwartung.</li>
+            <li><strong>Netzwerksicherheit & Disaster Recovery:</strong> Sicherer Fernzugriff via Cloudflare Tunnel (keine offenen Router-Ports) und Reverse Proxy. Automatisiertes, clientseitig verschlüsseltes Offsite-Backup-Konzept.</li>
+            <li><strong>Smart Home & Sensorik:</strong> Home-Assistant-Integration mit dediziertem Funk-Gateway (Zigbee & Z-Wave via verschlüsseltem MQTT) sowie eigenen Monitoring-Skripten und Push-Benachrichtigungen.</li>
             <li><strong>Hardware-Basis & Assemblierung:</strong> Eigenständige Konzeption, Assemblierung und Wartung der System-Hardware (Custom Builds), thermische Optimierung und praktische Fehleranalyse.</li>
         </ul>
     </div>
@@ -203,7 +201,7 @@
             <h3>Netzwerk & Tools</h3>
             <div class="tag-container">
                 <span class="tag">CI/CD (GitHub Actions)</span>
-                <span class="tag">Nginx Proxy Manager</span>
+                <span class="tag">Reverse Proxy</span>
                 <span class="tag">Git & GitHub</span>
                 <span class="tag">HTTPS / SSL / Zero-Trust</span>
                 <span class="tag">MQTT / InfluxDB</span>

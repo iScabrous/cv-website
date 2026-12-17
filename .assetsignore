@@ -1,6 +1,7 @@
 worker.js
 wrangler.jsonc
 README.md
+AGENTS.md
 .git
 .gitignore
 .assetsignore

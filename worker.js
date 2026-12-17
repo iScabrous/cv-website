@@ -2,34 +2,42 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
 
-    // Proxy the Kuma status badge server-side with 60s cache
+    // Proxy the status badge server-side with 60s cache (upstream URL configured via Worker secret)
     if (url.pathname === "/api/status-badge" || url.pathname === "/status-badge.svg") {
-      try {
-        const response = await fetch("https://kuma.nico-core.de/api/badge/12/status?style=for-the-badge", {
-          headers: {
+      const badgeUrl = env.KUMA_BADGE_URL;
+      if (badgeUrl) {
+        try {
+          const headers = {
             "User-Agent": "Cloudflare-Worker-Badge-Proxy"
-          },
-          signal: AbortSignal.timeout(3500),
-          cf: {
-            cacheTtl: 60,
-            cacheEverything: true
+          };
+          if (env.KUMA_BADGE_SECRET) {
+            headers["X-Badge-Secret"] = env.KUMA_BADGE_SECRET;
           }
-        });
 
-        if (response.ok) {
-          const svg = await response.text();
-          if (svg.includes("<svg")) {
-            return new Response(svg, {
-              headers: {
-                "Content-Type": "image/svg+xml; charset=utf-8",
-                "Cache-Control": "public, max-age=60, s-maxage=60",
-                "Access-Control-Allow-Origin": "*"
-              }
-            });
+          const response = await fetch(badgeUrl, {
+            headers,
+            signal: AbortSignal.timeout(3500),
+            cf: {
+              cacheTtl: 60,
+              cacheEverything: true
+            }
+          });
+
+          if (response.ok) {
+            const svg = await response.text();
+            if (svg.includes("<svg")) {
+              return new Response(svg, {
+                headers: {
+                  "Content-Type": "image/svg+xml; charset=utf-8",
+                  "Cache-Control": "public, max-age=60, s-maxage=60",
+                  "Access-Control-Allow-Origin": "*"
+                }
+              });
+            }
           }
+        } catch (e) {
+          // Fallback on network/fetch error
         }
-      } catch (e) {
-        // Fallback on network/fetch error
       }
 
       // Resilient fallback SVG (STATUS: UP) so visitor never sees a broken image
