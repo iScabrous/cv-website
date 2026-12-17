@@ -3,6 +3,7 @@
   "name": "cv-website",
   "main": "worker.js",
   "compatibility_date": "2025-09-27",
+  "keep_vars": true,
   "observability": {
     "enabled": true
   },

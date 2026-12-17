@@ -1,3 +1,10 @@
+const BADGE_SECURITY_HEADERS = {
+  "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+  "X-Content-Type-Options": "nosniff",
+  "Referrer-Policy": "strict-origin-when-cross-origin",
+  "Content-Security-Policy": "default-src 'none'; frame-ancestors 'none'"
+};
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -28,6 +35,7 @@ export default {
             if (svg.includes("<svg")) {
               return new Response(svg, {
                 headers: {
+                  ...BADGE_SECURITY_HEADERS,
                   "Content-Type": "image/svg+xml; charset=utf-8",
                   "Cache-Control": "public, max-age=60, s-maxage=60",
                   "Access-Control-Allow-Origin": "*"
@@ -44,6 +52,7 @@ export default {
       const fallbackSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="113" height="28" role="img" aria-label="STATUS: UP"><title>STATUS: UP</title><g shape-rendering="crispEdges"><rect width="71.5" height="28" fill="#555"/><rect x="71.5" width="41.5" height="28" fill="#66c20a"/></g><g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="100"><text transform="scale(.1)" x="357.5" y="175" textLength="475" fill="#fff">STATUS</text><text transform="scale(.1)" x="922.5" y="175" textLength="175" fill="#fff" font-weight="bold">UP</text></g></svg>`;
       return new Response(fallbackSvg, {
         headers: {
+          ...BADGE_SECURITY_HEADERS,
           "Content-Type": "image/svg+xml; charset=utf-8",
           "Cache-Control": "public, max-age=30",
           "Access-Control-Allow-Origin": "*"
