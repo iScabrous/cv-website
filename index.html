@@ -3,23 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="styles.css">
-    <link rel="icon" type="image/png" href="favicon.png">
-    <script src="script.js" defer></script>
-    <title>Nico Bührig | IT-Infrastruktur & System Design</title>
-    <meta name="title" content="Nico Bührig | IT-Infrastruktur & System Design">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#0b0f19">
+    <title>Nico Bührig | IT-Infrastruktur &amp; System Design</title>
     <meta name="description" content="Portfolio von Nico Bührig. Fokus auf Proxmox-Virtualisierung, DevOps-Automatisierung und praktische System-Infrastruktur.">
+    <link rel="canonical" href="https://cv.nico-core.de/">
+    <link rel="icon" type="image/png" sizes="192x192" href="favicon.png">
+    <link rel="apple-touch-icon" href="favicon.png">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
 
     <meta property="og:type" content="website">
+    <meta property="og:locale" content="de_DE">
     <meta property="og:url" content="https://cv.nico-core.de/">
     <meta property="og:title" content="Nico Bührig | IT-Infrastruktur Portfolio">
     <meta property="og:description" content="Fokus auf Proxmox-Virtualisierung, sicheren Fernzugriff und System-Automatisierung.">
     <meta property="og:image" content="https://cv.nico-core.de/og-preview.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Nico Bührig – IT-Infrastruktur Portfolio">
 
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Nico Bührig | IT-Infrastruktur">
     <meta name="twitter:description" content="Fokus auf Proxmox, DevOps und System-Automatisierung.">
     <meta name="twitter:image" content="https://cv.nico-core.de/og-preview.png">
+    <meta name="twitter:image:alt" content="Nico Bührig – IT-Infrastruktur Portfolio">
 </head>
 <body>
 
@@ -29,219 +38,230 @@
         <p class="subtitle">IT-Infrastruktur | Werkstudent | Homelab-Enthusiast</p>
     </header>
 
-    <h2>💼 Arbeitserfahrung</h2>
-    
-    <div class="card">
-        <div class="card-header">
-            <div class="card-title-wrapper">
-                <img src="Valeo-Logo.png" alt="Valeo Logo" class="company-logo" width="45" height="45">
-                <div>
-                    <p class="card-title">Valeo eAutomotive</p>
-                    <p class="card-subtitle">Werkstudent Discipline Software (HIL IT)</p>
+    <main>
+        <section aria-labelledby="section-experience">
+            <h2 id="section-experience"><span aria-hidden="true">💼</span> Arbeitserfahrung</h2>
+
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-title-wrapper">
+                        <img src="Valeo-Logo.png" alt="Valeo Logo" class="company-logo" width="45" height="45" decoding="async">
+                        <div>
+                            <h3 class="card-title">Valeo eAutomotive</h3>
+                            <p class="card-subtitle">Werkstudent Discipline Software (HIL IT)</p>
+                        </div>
+                    </div>
+                    <div class="date-badge">07/2023 – 07/2025</div>
+                </div>
+                <ul>
+                    <li><strong>Tool- &amp; Webentwicklung:</strong> Implementierung eines Web-Interfaces zur Verwaltung von HIL-Proxmox-VMs (PHP, Proxmox API, HTML, CSS, JavaScript).</li>
+                    <li><strong>Automatisierung &amp; Netzwerk:</strong> Entwicklung von PowerShell-Tools zur Remote-VM-Verwaltung (WinRM/CIM) für Updates und Netzlaufwerke sowie Skripte für Nmap-Subnetz-Scans.</li>
+                    <li><strong>Access Management:</strong> Erstellung komplexer Google Workflows zur Zutrittskontrolle, Rechteverwaltung und automatisierten Nutzeraufnahme im Active Directory (ADD) und in Google Groups.</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-title-wrapper">
+                        <img src="logo-siemens.png" alt="Siemens Logo" class="company-logo" width="45" height="45" decoding="async">
+                        <div>
+                            <h3 class="card-title">Siemens AG</h3>
+                            <p class="card-subtitle">Werkstudent Information Technology</p>
+                        </div>
+                    </div>
+                    <div class="date-badge">10/2020 – 10/2022</div>
+                </div>
+                <ul>
+                    <li><strong>IT-Projektmanagement:</strong> PMO-Unterstützung für komplexe globale IT Carve-out-Projekte.</li>
+                    <li><strong>Globaler Rollout:</strong> Konzeption, Test und Rollout-Steuerung von 90.000 Windows-Clients in über 150 Ländern.</li>
+                    <li><strong>Cybersecurity:</strong> Sicherstellung von Cybersecurity-Anforderungen und Aussteuerung länderspezifischer Rollout-Tests.</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-title-wrapper">
+                        <img src="Infineon-Logo.png" alt="Infineon Logo" class="company-logo" width="45" height="45" decoding="async">
+                        <div>
+                            <h3 class="card-title">Infineon Technologies AG</h3>
+                            <p class="card-subtitle">Praktikum (Customer Service)</p>
+                        </div>
+                    </div>
+                    <div class="date-badge">07/2017</div>
+                </div>
+                <p class="card-description-simple">
+                    Einwöchiges Praktikum im technischen Kundenservice: Einblicke in die internen Schnittstellen eines
+                    Halbleiterunternehmens sowie Begleitung von hardwarenahen Projekten (Mikrocontroller/Prototyping)
+                    und Prozessen der Fehleranalyse.
+                </p>
+            </div>
+        </section>
+
+        <section aria-labelledby="section-homelab">
+            <h2 id="section-homelab"><span aria-hidden="true">🖥️</span> Homelab &amp; Infrastruktur</h2>
+
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-title-wrapper">
+                        <img src="homelab-logo.png" alt="Homelab Logo" class="company-logo" width="45" height="45" loading="lazy" decoding="async">
+                        <div>
+                            <h3 class="card-title">
+                                <span>Proxmox Homelab &amp; GitOps</span>
+                                <img src="/api/status-badge" alt="Lab Status" class="status-badge" id="lab-status-badge" width="89" height="22" decoding="async">
+                            </h3>
+                            <p class="card-subtitle">Praktische Virtualisierung, CI/CD &amp; Automatisierung</p>
+                        </div>
+                    </div>
+                    <div class="date-badge">Laufend</div>
+                </div>
+                <ul>
+                    <li><strong>Virtualisierung &amp; Container-Isolation:</strong> Betrieb isolierter LXC-Container auf Proxmox VE mit eigener Firewall-Struktur (getrennte Regelsätze für Webdienste, Infrastruktur und CI/CD). Versionierung aller Stacks via Git.</li>
+                    <li><strong>GitOps CI/CD &amp; Automatisierung:</strong> Deployment-Pipeline via GitHub Actions und eigenem Self-Hosted Runner. Automatisierte Syntax- und Secret-Prüfungen vor dem Rollout sowie Shell-Skripte zur Systemwartung.</li>
+                    <li><strong>Netzwerksicherheit &amp; Disaster Recovery:</strong> Sicherer Fernzugriff via Cloudflare Tunnel (keine offenen Router-Ports) und Reverse Proxy. Automatisiertes, clientseitig verschlüsseltes Offsite-Backup-Konzept.</li>
+                    <li><strong>Smart Home &amp; Sensorik:</strong> Home-Assistant-Integration mit dediziertem Funk-Gateway (Zigbee &amp; Z-Wave via verschlüsseltem MQTT) sowie eigenen Monitoring-Skripten und Push-Benachrichtigungen.</li>
+                    <li><strong>Hardware-Basis &amp; Assemblierung:</strong> Eigenständige Konzeption, Assemblierung und Wartung der System-Hardware (Custom Builds), thermische Optimierung und praktische Fehleranalyse.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section aria-labelledby="section-education">
+            <h2 id="section-education"><span aria-hidden="true">🎓</span> Bildungsweg</h2>
+
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-title-wrapper">
+                        <img src="FAU-Logo.png" alt="FAU Logo" class="company-logo" width="45" height="45" loading="lazy" decoding="async">
+                        <div>
+                            <h3 class="card-title">FAU Erlangen-Nürnberg</h3>
+                            <p class="card-subtitle">B.Sc. Informations- und Kommunikationstechnik (IuK)</p>
+                        </div>
+                    </div>
+                    <div class="date-badge">Seit WS 2025/26</div>
+                </div>
+                <ul>
+                    <li>Fokus auf Netzwerksysteme, Infrastruktur und Nachrichtentechnik.</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-title-wrapper">
+                        <img src="FAU-Logo.png" alt="FAU Logo" class="company-logo" width="45" height="45" loading="lazy" decoding="async">
+                        <div>
+                            <h3 class="card-title">FAU Erlangen-Nürnberg</h3>
+                            <p class="card-subtitle">B.Sc. Informatik (Fachwechsel)</p>
+                        </div>
+                    </div>
+                    <div class="date-badge">10/2021 – SS 2025</div>
+                </div>
+                <ul>
+                    <li><strong>Nebenfach:</strong> BWL und Enterprise Content &amp; Collaboration Management (ECCM).</li>
+                    <li><strong>Praxis &amp; Projekte:</strong> Applied Software Engineering Bachelor-Praktikum (Note: 1,3) sowie Hauptseminar - Nailing your Thesis (Note: 1,7).</li>
+                    <li><strong>Theoretische Informatik:</strong> Berechenbarkeit und Formale Sprachen, Grundlagen der Logik, Theorie der Programmierung.</li>
+                    <li><strong>Datenbanksysteme &amp; Modellierung:</strong> Implementierung von Datenbanksystemen, Konzeptionelle Modellierung.</li>
+                    <li><strong>Spezialisierungen:</strong> Vertiefungsrichtung IT-Sicherheit (Forensische Informatik), Zukunft der Automobiltechnik und Automotive Systems and Software Engineering.</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-title-wrapper">
+                        <img src="hlg-logo.png" alt="HLG Logo" class="company-logo" width="45" height="45" loading="lazy" decoding="async">
+                        <div>
+                            <h3 class="card-title">Helene-Lange-Gymnasium Fürth</h3>
+                            <p class="card-subtitle">Allgemeine Hochschulreife (Abitur)</p>
+                        </div>
+                    </div>
+                    <div class="date-badge">09/2012 – 07/2020</div>
                 </div>
             </div>
-            <div class="date-badge">07/2023 – 07/2025</div>
-        </div>
-        <ul>
-            <li><strong>Tool- & Webentwicklung:</strong> Implementierung eines Web-Interfaces zur Verwaltung von HIL-Proxmox-VMs (PHP, Proxmox API, HTML, CSS, JavaScript).</li>
-            <li><strong>Automatisierung & Netzwerk:</strong> Entwicklung von PowerShell-Tools zur Remote-VM-Verwaltung (WinRM/CIM) für Updates und Netzlaufwerke sowie Skripte für Nmap-Subnetz-Scans.</li>
-            <li><strong>Access Management:</strong> Erstellung komplexer Google Workflows zur Zutrittskontrolle, Rechteverwaltung und automatisierten Nutzeraufnahme im Active Directory (ADD) und in Google Groups.</li>
-        </ul>
-    </div>
+        </section>
 
-    <div class="card">
-        <div class="card-header">
-            <div class="card-title-wrapper">
-                <img src="logo-siemens.png" alt="Siemens Logo" class="company-logo" width="45" height="45">
-                <div>
-                    <p class="card-title">Siemens AG</p>
-                    <p class="card-subtitle">Werkstudent Information Technology</p>
+        <section aria-labelledby="section-skills">
+            <h2 id="section-skills"><span aria-hidden="true">⚙️</span> Technologien &amp; Kompetenzen</h2>
+
+            <div class="skills-grid">
+                <div class="skill-box">
+                    <h3>Infrastruktur &amp; Plattformen</h3>
+                    <div class="tag-container">
+                        <span class="tag">Proxmox VE</span>
+                        <span class="tag">Linux (Debian/Ubuntu)</span>
+                        <span class="tag">Docker &amp; LXC</span>
+                        <span class="tag">Cloudflare (Access/DNS)</span>
+                        <span class="tag">Home Assistant</span>
+                        <span class="tag">Proxmox Firewall</span>
+                        <span class="tag">Hardware-Assemblierung</span>
+                        <span class="tag">Hardware-Fehleranalyse</span>
+                        <span class="tag">Kühlkonzepte (AiO)</span>
+                    </div>
+                </div>
+
+                <div class="skill-box">
+                    <h3>Programmierung &amp; Markup</h3>
+                    <div class="tag-container">
+                        <span class="tag green">Python</span>
+                        <span class="tag green">Java</span>
+                        <span class="tag green">JavaScript</span>
+                        <span class="tag green">PHP</span>
+                        <span class="tag green">C</span>
+                        <span class="tag green">Scala</span>
+                        <span class="tag green">PowerShell</span>
+                        <span class="tag green">Google Apps Script</span>
+                        <span class="tag green">HTML &amp; CSS</span>
+                        <span class="tag green">SQL (MySQL)</span>
+                        <span class="tag green">YAML</span>
+                        <span class="tag green">Assembler</span>
+                        <span class="tag green">VHDL</span>
+                    </div>
+                </div>
+
+                <div class="skill-box">
+                    <h3>Netzwerk &amp; Tools</h3>
+                    <div class="tag-container">
+                        <span class="tag">CI/CD (GitHub Actions)</span>
+                        <span class="tag">Reverse Proxy</span>
+                        <span class="tag">Git &amp; GitHub</span>
+                        <span class="tag">HTTPS / SSL / Zero-Trust</span>
+                        <span class="tag">MQTT / InfluxDB</span>
+                        <span class="tag">Z-Wave &amp; Zigbee</span>
+                    </div>
+                </div>
+
+                <div class="skill-box">
+                    <h3>Methoden &amp; Prozesse</h3>
+                    <div class="tag-container">
+                        <span class="tag">Agile Methoden</span>
+                        <span class="tag">Prozessoptimierung</span>
+                        <span class="tag">BPM</span>
+                        <span class="tag">ECCM</span>
+                    </div>
                 </div>
             </div>
-            <div class="date-badge">10/2020 – 10/2022</div>
-        </div>
-        <ul>
-            <li><strong>IT-Projektmanagement:</strong> PMO-Unterstützung für komplexe globale IT Carve-out-Projekte.</li>
-            <li><strong>Globaler Rollout:</strong> Konzeption, Test und Rollout-Steuerung von 90.000 Windows-Clients in über 150 Ländern.</li>
-            <li><strong>Cybersecurity:</strong> Sicherstellung von Cybersecurity-Anforderungen und Aussteuerung länderspezifischer Rollout-Tests.</li>
-        </ul>
-    </div>
+        </section>
+    </main>
 
-    <div class="card">
-        <div class="card-header">
-            <div class="card-title-wrapper">
-                <img src="Infineon-Logo.png" alt="Infineon Logo" class="company-logo" width="45" height="45">
-                <div>
-                    <p class="card-title">Infineon Technologies AG</p>
-                    <p class="card-subtitle">Praktikum (Customer Service)</p>
-                </div>
-            </div>
-            <div class="date-badge">07/2017</div>
-        </div>
-        <p class="card-description-simple">
-            Einwöchiges Praktikum im technischen Kundenservice: Einblicke in die internen Schnittstellen eines 
-            Halbleiterunternehmens sowie Begleitung von hardwarenahen Projekten (Mikrocontroller/Prototyping) 
-            und Prozessen der Fehleranalyse.
-        </p>
-    </div>
-
-    <h2>🖥️ Homelab & Infrastruktur</h2>
-
-    <div class="card">
-        <div class="card-header">
-            <div class="card-title-wrapper">
-                <img src="homelab-logo.png" alt="Homelab Logo" class="company-logo" width="45" height="45">
-                <div>
-                    <p class="card-title">
-                        Proxmox Homelab & GitOps
-                        <img src="/api/status-badge" alt="Lab Status" class="status-badge" id="lab-status-badge">
-                    </p>
-                    <p class="card-subtitle">Praktische Virtualisierung, CI/CD & Automatisierung</p>
-                </div>
-            </div>
-            <div class="date-badge">Laufend</div>
-        </div>
-        <ul>
-            <li><strong>Virtualisierung & Container-Isolation:</strong> Betrieb isolierter LXC-Container auf Proxmox VE mit eigener Firewall-Struktur (getrennte Regelsätze für Webdienste, Infrastruktur und CI/CD). Versionierung aller Stacks via Git.</li>
-            <li><strong>GitOps CI/CD & Automatisierung:</strong> Deployment-Pipeline via GitHub Actions und eigenem Self-Hosted Runner. Automatisierte Syntax- und Secret-Prüfungen vor dem Rollout sowie Shell-Skripte zur Systemwartung.</li>
-            <li><strong>Netzwerksicherheit & Disaster Recovery:</strong> Sicherer Fernzugriff via Cloudflare Tunnel (keine offenen Router-Ports) und Reverse Proxy. Automatisiertes, clientseitig verschlüsseltes Offsite-Backup-Konzept.</li>
-            <li><strong>Smart Home & Sensorik:</strong> Home-Assistant-Integration mit dediziertem Funk-Gateway (Zigbee & Z-Wave via verschlüsseltem MQTT) sowie eigenen Monitoring-Skripten und Push-Benachrichtigungen.</li>
-            <li><strong>Hardware-Basis & Assemblierung:</strong> Eigenständige Konzeption, Assemblierung und Wartung der System-Hardware (Custom Builds), thermische Optimierung und praktische Fehleranalyse.</li>
-        </ul>
-    </div>
-
-    <h2>🎓 Bildungsweg</h2>
-
-    <div class="card">
-        <div class="card-header">
-            <div class="card-title-wrapper">
-                <img src="FAU-Logo.png" alt="FAU Logo" class="company-logo" width="45" height="45">
-                <div>
-                    <p class="card-title">FAU Erlangen-Nürnberg</p>
-                    <p class="card-subtitle">B.Sc. Informations- und Kommunikationstechnik (IuK)</p>
-                </div>
-            </div>
-            <div class="date-badge">Seit WS 2025/26</div>
-        </div>
-        <ul>
-            <li>Fokus auf Netzwerksysteme, Infrastruktur und Nachrichtentechnik.</li>
-        </ul>
-    </div>
-    <div class="card">
-        <div class="card-header">
-            <div class="card-title-wrapper">
-                <img src="FAU-Logo.png" alt="FAU Logo" class="company-logo" width="45" height="45">
-                <div>
-                    <p class="card-title">FAU Erlangen-Nürnberg</p>
-                    <p class="card-subtitle">B.Sc. Informatik (Fachwechsel)</p>
-                </div>
-            </div>
-            <div class="date-badge">10/2021 – SS 2025</div>
-        </div>
-        <ul>
-            <li><strong>Nebenfach:</strong> BWL und Enterprise Content & Collaboration Management (ECCM).</li>
-            <li><strong>Praxis & Projekte:</strong> Applied Software Engineering Bachelor-Praktikum (Note: 1,3) sowie Hauptseminar - Nailing your Thesis (Note: 1,7).</li>
-            <li><strong>Theoretische Informatik:</strong> Berechenbarkeit und Formale Sprachen, Grundlagen der Logik, Theorie der Programmierung.</li>
-            <li><strong>Datenbanksysteme & Modellierung:</strong> Implementierung von Datenbanksystemen, Konzeptionelle Modellierung.</li>
-            <li><strong>Spezialisierungen:</strong> Vertiefungsrichtung IT-Sicherheit (Forensische Informatik), Zukunft der Automobiltechnik und Automotive Systems and Software Engineering.</li>
-        </ul>
-    </div>
-
-    <div class="card">
-        <div class="card-header">
-            <div class="card-title-wrapper">
-                <img src="hlg-logo.png" alt="HLG Logo" class="company-logo" width="45" height="45">
-                <div>
-                    <p class="card-title">Helene-Lange-Gymnasium Fürth</p>
-                    <p class="card-subtitle">Allgemeine Hochschulreife (Abitur)</p>
-                </div>
-            </div>
-            <div class="date-badge">09/2012 – 07/2020</div>
-        </div>
-    </div>
-
-    <h2>⚙️ Technologien & Kompetenzen</h2>
-    
-    <div class="skills-grid">
-        <div class="skill-box">
-            <h3>Infrastruktur & Plattformen</h3>
-            <div class="tag-container">
-                <span class="tag">Proxmox VE</span>
-                <span class="tag">Linux (Debian/Ubuntu)</span>
-                <span class="tag">Docker & LXC</span>
-                <span class="tag">Cloudflare (Access/DNS)</span>
-                <span class="tag">Home Assistant</span>
-                <span class="tag">Proxmox Firewall</span>
-                <span class="tag">Hardware-Assemblierung</span>
-                <span class="tag">Hardware-Fehleranalyse</span>
-                <span class="tag">Kühlkonzepte (AiO)</span>
-            </div>
-        </div>
-        
-        <div class="skill-box">
-            <h3>Programmierung & Markup</h3>
-            <div class="tag-container">
-                <span class="tag green">Python</span>
-                <span class="tag green">Java</span>
-                <span class="tag green">JavaScript</span>
-                <span class="tag green">PHP</span>
-                <span class="tag green">C</span>
-                <span class="tag green">Scala</span>
-                <span class="tag green">PowerShell</span>
-                <span class="tag green">Google Apps Script</span>
-                <span class="tag green">HTML & CSS</span>
-                <span class="tag green">SQL (MySQL)</span>
-                <span class="tag green">YAML</span>
-                <span class="tag green">Assembler</span>
-                <span class="tag green">VHDL</span>
-            </div>
+    <footer>
+        <div class="footer-left">
+            <div class="footer-name">Nico Bührig</div>
+            <div class="footer-location">Fürth, Deutschland</div>
         </div>
 
-        <div class="skill-box">
-            <h3>Netzwerk & Tools</h3>
-            <div class="tag-container">
-                <span class="tag">CI/CD (GitHub Actions)</span>
-                <span class="tag">Reverse Proxy</span>
-                <span class="tag">Git & GitHub</span>
-                <span class="tag">HTTPS / SSL / Zero-Trust</span>
-                <span class="tag">MQTT / InfluxDB</span>
-                <span class="tag">Z-Wave & Zigbee</span>
-            </div>
+        <div class="footer-right">
+            <a href="#mail-link" id="mail-link" class="footer-link">
+                <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                <span id="mail-text">kontakt.nico [at] buehrig.org</span>
+            </a>
+            <a href="https://www.linkedin.com/in/nico-b-4a228a290" target="_blank" rel="noopener noreferrer" class="footer-link">
+                <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                LinkedIn
+            </a>
+            <a href="https://github.com/iScabrous" target="_blank" rel="noopener noreferrer" class="footer-link">
+                <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                GitHub
+            </a>
         </div>
-
-        <div class="skill-box">
-            <h3>Methoden & Prozesse</h3>
-            <div class="tag-container">
-                <span class="tag">Agile Methoden</span>
-                <span class="tag">Prozessoptimierung</span>
-                <span class="tag">BPM</span>
-                <span class="tag">ECCM</span>
-            </div>
-        </div>
-    </div>
-
+    </footer>
 </div>
 
-<footer>
-    <div class="footer-left">
-        <div class="footer-name">Nico Bührig</div>
-        <div class="footer-location">Fürth, Deutschland</div>
-    </div>
-    
-    <div class="footer-right">
-        <a href="#" id="mail-link" class="footer-link">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-            <span id="mail-text">E-Mail laden...</span>
-        </a>
-        <a href="https://www.linkedin.com/in/nico-b-4a228a290" target="_blank" rel="noopener noreferrer" class="footer-link">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
-            LinkedIn
-        </a>
-        <a href="https://github.com/iScabrous" target="_blank" rel="noopener noreferrer" class="footer-link">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-            GitHub
-        </a>
-    </div>
-</footer>
 </body>
 </html>

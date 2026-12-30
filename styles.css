@@ -1,4 +1,5 @@
 :root {
+    color-scheme: dark;
     --bg-color: #0b0f19;
     --card-bg: #151b2b;
     --text-main: #e2e8f0;
@@ -8,11 +9,18 @@
     --gradient: linear-gradient(90deg, var(--accent-primary), var(--accent-secondary));
 }
 
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
 body {
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     background-color: var(--bg-color);
     color: var(--text-main);
     line-height: 1.6;
+    overflow-wrap: break-word;
     margin: 0;
     padding: 40px 20px;
 }
@@ -27,22 +35,25 @@ header {
 }
 
 h1 {
-    font-size: 3.5rem;
+    font-size: clamp(2.25rem, 6vw, 3.5rem);
+    line-height: 1.2;
+    padding-bottom: 0.05em;
     margin: 0 0 10px 0;
     background: var(--gradient);
     -webkit-background-clip: text;
     background-clip: text;
+    color: transparent;
     -webkit-text-fill-color: transparent;
 }
 
 .subtitle {
-    font-size: 1.5rem;
+    font-size: clamp(1.1rem, 3.2vw, 1.5rem);
     color: var(--text-muted);
     margin: 0;
 }
 
 h2 {
-    font-size: 1.8rem;
+    font-size: clamp(1.4rem, 4vw, 1.8rem);
     border-bottom: 1px solid #2e3c56;
     padding-bottom: 10px;
     margin-top: 50px;
@@ -62,27 +73,37 @@ h2 {
 }
 
 .card:hover {
-    transform: translateY(-2px);
     border-color: var(--accent-primary);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .card:hover {
+        transform: translateY(-2px);
+    }
 }
 
 .card-header {
     display: flex;
     justify-content: space-between;
-    align-items: baseline;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 10px 16px;
     margin-bottom: 15px;
 }
 
-/* Neues Flex-Layout für Logos neben dem Titel */
+/* Flex-Layout für Logos neben dem Titel */
 .card-title-wrapper {
     display: flex;
     align-items: center;
     gap: 15px;
+    min-width: 0;
+    flex: 1 1 240px;
 }
 
 .company-logo {
     width: 45px;
     height: 45px;
+    flex-shrink: 0;
     border-radius: 8px;
     object-fit: contain;
     background-color: #fff; /* Falls Logos transparent sind */
@@ -94,6 +115,10 @@ h2 {
     font-weight: bold;
     color: var(--accent-secondary);
     margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 10px;
 }
 
 .card-subtitle {
@@ -124,7 +149,7 @@ li {
 
 .skills-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
     gap: 20px;
 }
 
@@ -166,6 +191,7 @@ li {
     color: #34d399;
     border-color: rgba(16, 185, 129, 0.3);
 }
+
 /* Footer Styles */
 footer {
     margin-top: 80px;
@@ -187,9 +213,12 @@ footer {
 .footer-name {
     font-size: 1.6rem;
     font-weight: bold;
+    line-height: 1.2;
+    padding-bottom: 0.05em;
     background: var(--gradient);
     -webkit-background-clip: text;
     background-clip: text;
+    color: transparent;
     -webkit-text-fill-color: transparent;
 }
 
@@ -218,23 +247,148 @@ footer {
     color: var(--accent-secondary);
 }
 
+.footer-link:focus-visible {
+    color: var(--accent-secondary);
+    outline: 2px solid var(--accent-secondary);
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+
 .footer-link svg {
     width: 18px;
     height: 18px;
+    flex-shrink: 0;
 }
 
 .status-badge {
     height: 22px;
-    vertical-align: text-bottom;
-    margin-left: 10px;
+    width: auto;
+    display: inline-block;
     border-radius: 4px;
     border: none;
 }
 
 /* Spezielle Klasse für kompakte Praktikums-Beschreibungen */
 .card-description-simple {
-    margin-top: 10px;
-    font-size: 0.95rem; /* Dezent kleiner */
+    margin: 10px 0 0 0;
+    font-size: 0.95rem;
     color: var(--text-muted);
     line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 24px 16px;
+    }
+
+    header {
+        margin-bottom: 40px;
+    }
+
+    .card {
+        padding: 18px;
+    }
+
+    footer {
+        margin-top: 50px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+}
+
+@media (forced-colors: active) {
+    h1,
+    .footer-name {
+        background: none;
+        -webkit-text-fill-color: CanvasText;
+        color: CanvasText;
+    }
+}
+
+@media print {
+    :root {
+        color-scheme: light;
+    }
+
+    body {
+        background: #fff;
+        color: #0f172a;
+        padding: 0;
+        font-size: 10.5pt;
+        line-height: 1.45;
+    }
+
+    .container {
+        max-width: 100%;
+    }
+
+    header {
+        margin-bottom: 20px;
+    }
+
+    h1,
+    .footer-name {
+        background: none;
+        -webkit-text-fill-color: #0f172a;
+        color: #0f172a;
+    }
+
+    h1 {
+        font-size: 24pt;
+    }
+
+    .subtitle,
+    .card-subtitle,
+    .card-description-simple,
+    .footer-location,
+    ul {
+        color: #334155;
+    }
+
+    h2 {
+        font-size: 14pt;
+        color: #0f172a;
+        border-bottom-color: #cbd5e1;
+        margin-top: 22px;
+        margin-bottom: 12px;
+        break-after: avoid;
+    }
+
+    .card,
+    .skill-box {
+        background: #fff;
+        border: 1px solid #cbd5e1;
+        padding: 14px;
+        margin-bottom: 12px;
+        break-inside: avoid;
+    }
+
+    .card-title,
+    .skill-box h3 {
+        color: #0f172a;
+    }
+
+    .date-badge,
+    .tag,
+    .tag.green {
+        background: #f1f5f9;
+        color: #1e293b;
+        border: 1px solid #cbd5e1;
+    }
+
+    .status-badge {
+        display: none;
+    }
+
+    footer {
+        margin-top: 24px;
+        padding-top: 14px;
+        border-top-color: #cbd5e1;
+        break-inside: avoid;
+    }
+
+    .footer-link {
+        color: #0f172a;
+    }
 }

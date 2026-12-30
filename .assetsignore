@@ -2,6 +2,17 @@ worker.js
 wrangler.jsonc
 README.md
 AGENTS.md
+CLAUDE.md
+GEMINI.md
+LICENSE*
+package*.json
+node_modules
+.wrangler
+.dev.vars*
+.env*
+*.local
+.vscode
+.idea
 .git
 .github
 .gitignore
