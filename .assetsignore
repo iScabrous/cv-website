@@ -3,5 +3,6 @@ wrangler.jsonc
 README.md
 AGENTS.md
 .git
+.github
 .gitignore
 .assetsignore
