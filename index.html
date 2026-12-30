@@ -35,7 +35,7 @@
 <div class="container">
     <header>
         <h1>Nico Bührig</h1>
-        <p class="subtitle">IT-Infrastruktur | Werkstudent | Homelab-Enthusiast</p>
+        <p class="subtitle">IT-Infrastruktur | B.Sc. IuK-Student | Homelab-Enthusiast</p>
     </header>
 
     <main>
@@ -115,10 +115,10 @@
                     <div class="date-badge">Laufend</div>
                 </div>
                 <ul>
-                    <li><strong>Virtualisierung &amp; Container-Isolation:</strong> Betrieb isolierter LXC-Container auf Proxmox VE mit eigener Firewall-Struktur (getrennte Regelsätze für Webdienste, Infrastruktur und CI/CD). Versionierung aller Stacks via Git.</li>
-                    <li><strong>GitOps CI/CD &amp; Automatisierung:</strong> Deployment-Pipeline via GitHub Actions und eigenem Self-Hosted Runner. Automatisierte Syntax- und Secret-Prüfungen vor dem Rollout sowie Shell-Skripte zur Systemwartung.</li>
-                    <li><strong>Netzwerksicherheit &amp; Disaster Recovery:</strong> Sicherer Fernzugriff via Cloudflare Tunnel (keine offenen Router-Ports) und Reverse Proxy. Automatisiertes, clientseitig verschlüsseltes Offsite-Backup-Konzept.</li>
-                    <li><strong>Smart Home &amp; Sensorik:</strong> Home-Assistant-Integration mit dediziertem Funk-Gateway (Zigbee &amp; Z-Wave via verschlüsseltem MQTT) sowie eigenen Monitoring-Skripten und Push-Benachrichtigungen.</li>
+                    <li><strong>Virtualisierung &amp; Container-Isolation:</strong> Betrieb isolierter LXC-Container auf Proxmox VE mit gehärteten Docker-Compose-Stacks und segmentierter Firewall-Struktur (inkl. Egress-Allowlists für Ingress-, Runner- und Agent-Hosts).</li>
+                    <li><strong>GitOps CI/CD &amp; Secrets:</strong> Deployment-Pipeline via GitHub Actions und eigenem Self-Hosted Runner, SOPS-verschlüsselte Secrets (age), OpenTofu für Cloudflare-Konfiguration sowie automatisierte Policy-, Syntax- und Secret-Prüfungen vor dem Rollout.</li>
+                    <li><strong>Netzwerksicherheit &amp; Disaster Recovery:</strong> Sicherer Fernzugriff via Cloudflare Tunnel (keine offenen Router-Ports), deklarativer Caddy Reverse Proxy (DNS-01 Wildcard-TLS, CrowdSec) und HA-DNS. Clientseitig verschlüsseltes 3-2-1-Backup inkl. unveränderlichem Offsite-Speicher.</li>
+                    <li><strong>Observability &amp; Smart Home:</strong> Zentrales Logging mit VictoriaLogs, Home-Assistant-Integration mit dediziertem Funk-Gateway (Zigbee &amp; Z-Wave via MQTT) sowie automatisierte Health-Checks und Push-Benachrichtigungen.</li>
                     <li><strong>Hardware-Basis &amp; Assemblierung:</strong> Eigenständige Konzeption, Assemblierung und Wartung der System-Hardware (Custom Builds), thermische Optimierung und praktische Fehleranalyse.</li>
                 </ul>
             </div>
@@ -197,21 +197,19 @@
                 </div>
 
                 <div class="skill-box">
-                    <h3>Programmierung &amp; Markup</h3>
+                    <h3>Programmierung &amp; Skripting</h3>
                     <div class="tag-container">
                         <span class="tag green">Python</span>
+                        <span class="tag green">Bash</span>
+                        <span class="tag green">PowerShell</span>
                         <span class="tag green">Java</span>
-                        <span class="tag green">JavaScript</span>
                         <span class="tag green">PHP</span>
                         <span class="tag green">C</span>
-                        <span class="tag green">Scala</span>
-                        <span class="tag green">PowerShell</span>
-                        <span class="tag green">Google Apps Script</span>
+                        <span class="tag green">JavaScript</span>
+                        <span class="tag green">SQL</span>
                         <span class="tag green">HTML &amp; CSS</span>
-                        <span class="tag green">SQL (MySQL)</span>
                         <span class="tag green">YAML</span>
-                        <span class="tag green">Assembler</span>
-                        <span class="tag green">VHDL</span>
+                        <span class="tag green">Google Apps Script</span>
                     </div>
                 </div>
 
@@ -219,10 +217,14 @@
                     <h3>Netzwerk &amp; Tools</h3>
                     <div class="tag-container">
                         <span class="tag">CI/CD (GitHub Actions)</span>
-                        <span class="tag">Reverse Proxy</span>
+                        <span class="tag">Caddy (Reverse Proxy)</span>
+                        <span class="tag">SOPS / age</span>
+                        <span class="tag">OpenTofu (IaC)</span>
+                        <span class="tag">CrowdSec</span>
+                        <span class="tag">VictoriaLogs</span>
                         <span class="tag">Git &amp; GitHub</span>
-                        <span class="tag">HTTPS / SSL / Zero-Trust</span>
-                        <span class="tag">MQTT / InfluxDB</span>
+                        <span class="tag">HTTPS / TLS / Zero-Trust</span>
+                        <span class="tag">MQTT</span>
                         <span class="tag">Z-Wave &amp; Zigbee</span>
                     </div>
                 </div>
